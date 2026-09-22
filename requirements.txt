@@ -1,0 +1,6 @@
+geopandas
+gurobipy
+matplotlib
+numpy
+pandas
+scipy
